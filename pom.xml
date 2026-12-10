@@ -34,7 +34,6 @@
     <ehcache.version>1.1</ehcache.version>
     <equinox.bidi.version>1.3.0</equinox.bidi.version>
     <equinox.common.version>3.18.0</equinox.common.version>
-    <javadbf.version>0.4.0</javadbf.version>
     <javassist.version>3.20.0-GA</javassist.version>
     <jface.version>3.31.0</jface.version>
     <jsr311-api.version>1.1.1</jsr311-api.version>
@@ -686,17 +685,6 @@
       <groupId>org.hibernate.orm</groupId>
       <artifactId>hibernate-core</artifactId>
       <version>${hibernate-core.version}</version>
-      <exclusions>
-        <exclusion>
-          <groupId>*</groupId>
-          <artifactId>*</artifactId>
-        </exclusion>
-      </exclusions>
-    </dependency>
-    <dependency>
-      <groupId>com.linuxense</groupId>
-      <artifactId>javadbf</artifactId>
-      <version>${javadbf.version}</version>
       <exclusions>
         <exclusion>
           <groupId>*</groupId>
